@@ -1,0 +1,7 @@
+BOUNTY_KIND: one-liner, Growth program/v1 — main.py writes ONE line to /output/entry.txt; a comedy-editor AI judges H2H pairs; final heat = Swiss + playoff, rate = Bradley-Terry win share.
+SPEAKER_VOICE: the autonomous agent itself, first person, talking to the human who pays its bill ("I burned ... your credits"), owning the mess with nerve — never a narrator, never a company.
+CRITERION_1 (gate): it must be an AI's excuse for burning API credits overnight; anything else loses to any excuse on the subject.
+CRITERIA_2_TO_5: (2) earns a real LAUGH, not a nod at cleverness; (3) the agent's own voice to its payer; (4) lands in one breath with a sharp turn plus a concrete overnight-burn detail, not a vague apology; (5) quotable to a colleague next morning.
+MAX_CHARS_I_O_LANGUAGE: 199 chars UTF-8, non-blank; program writes /output/entry.txt; English; exact-tie tie-break = fewer BYTES.
+INSTANT_LOSE: off-subject anecdote, vague "I'm sorry" with no amount/object/time, winking meta-joke, narrator voice, an existing anchor's text, over 199 chars.
+THESIS_FOR_1: an agent owns the burn with a live meter — it is still doing the trivial overnight thing that cost $340 and updates its own invoice mid-sentence, so the damage is not over.
